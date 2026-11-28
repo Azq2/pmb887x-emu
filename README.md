@@ -60,20 +60,21 @@ LG phones need `--device` and an EFA image: see [LG fullflash](docs/usage.md#rea
 | Siemens SL75       | siemens-sl75  |
 
 **Siemens SGL platform**
-| Phone              | Emulator     |
-|--------------------|--------------|
-| Siemens C65        | siemens-c65  |
-| Siemens CX65       | siemens-cx65 |
-| Siemens M65        | siemens-m65  |
-| Siemens S65        | siemens-s65  |
-| Siemens SL65       | siemens-sl65 |
-| Siemens SK65       | siemens-sk65 |
-| Siemens CX70       | siemens-cx70 |
-| Siemens C72        | siemens-c72  |
-| Siemens C75        | siemens-c75  |
-| Siemens CX75       | siemens-cx75 |
-| Siemens M75        | siemens-m75  |
-| Siemens ME75       | siemens-me75 |
+| Phone             | Emulator       |
+|-------------------|----------------|
+| Siemens C65       | siemens-c65    |
+| Siemens CX65      | siemens-cx65   |
+| Siemens M65       | siemens-m65    |
+| Siemens S65       | siemens-s65    |
+| Siemens SL65      | siemens-sl65   |
+| Siemens SK65      | siemens-sk65   |
+| Siemens SK65 (RU) | siemens-sk65ru |
+| Siemens CX70      | siemens-cx70   |
+| Siemens C72       | siemens-c72    |
+| Siemens C75       | siemens-c75    |
+| Siemens CX75      | siemens-cx75   |
+| Siemens M75       | siemens-m75    |
+| Siemens ME75      | siemens-me75   |
 
 **LG SG2 platform**
 | Phone                         | Emulator     |
